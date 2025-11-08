@@ -1,0 +1,31 @@
+@font-face {
+    font-family: YekanBakh;
+    font-style: normal;
+    font-weight: 300;
+    src: url('YekanBakhFaNum-Light.woff') format('woff'),
+        url('YekanBakhFaNum-Light.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: YekanBakh;
+    font-style: normal;
+    font-weight: normal;
+    src: url('YekanBakhFaNum-Regular.woff') format('woff'),
+        url('YekanBakhFaNum-Regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: YekanBakh;
+    font-style: normal;
+    font-weight: 600;
+    src: url('YekanBakhFaNum-SemiBold.woff') format('woff'),
+        url('YekanBakhFaNum-SemiBold.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: YekanBakh;
+    font-style: normal;
+    font-weight: bold;
+    src: url('YekanBakhFaNum-Bold.woff') format('woff'),
+        url('YekanBakhFaNum-Bold.woff2') format('woff2');
+}

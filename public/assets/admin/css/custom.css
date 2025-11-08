@@ -1,0 +1,80 @@
+::placeholder{
+    text-align: right;
+}
+textarea{
+    min-height: 125px !important;
+    max-height: 250px !important;
+}
+.wc-stats{
+    right: 0 !important;
+    left: 20px;
+}.wc-title{
+    text-align: right;
+    font-size: 9px;
+}.wc-progress{
+    direction: rtl;
+}.wc-progress-bx * {
+    margin-top: 12px;
+}.widget-bg3{
+    padding: 33px;
+}.wc-stats{
+    font-size: 15px;
+}
+.ttr-sidebar-navi a > span{
+    text-align: right;
+}.ttr-sidebar-navi li{
+    direction: rtl;
+}
+.comments-list ul li .comments-btn, .new-user-list ul li .new-users-btn {
+    margin-left: 0 !important;
+}.comments-title{
+    text-align: right;
+}.comments-list .comments-title .comments-title-name, .comments-list .comments-title .comments-course-name {
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    display: block;
+    line-height: 20px;
+}.comments-list .comments-title .comments-course-name img{
+    width: 35px;
+    height: 35px;
+}
+.edit-profile{
+    direction: rtl;
+}#profileViewer{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}.profileInput::-webkit-file-upload-button{
+    width: 100px;
+    height: 100px;
+    visibility: hidden;
+}
+.card-courses-list * {
+    text-align: right;
+}.card-courses-view > li > h4{
+    text-align: center;
+}
+#posterViewer{
+    width: 100%;
+    height: 200px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}.posterInput::-webkit-file-upload-button{
+    width: 100%;
+    height: 200px;
+    visibility: hidden;
+}
+#errorList > li{
+    text-align: right;
+}
+.action-box img, .ttr-post-media img{
+    height: 200px !important;
+}
+.hidden{
+    opacity: 0 !important;
+}

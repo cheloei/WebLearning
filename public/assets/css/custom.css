@@ -1,0 +1,60 @@
+*{
+    text-align: right;
+}
+.text-center, .text-center *{
+    text-align: center !important;
+    display: block;
+    margin: auto;
+}
+.text-center2, .text-center2 *{
+    text-align: center !important;
+}
+.is-invalid{
+    border-color: red !important;
+}
+input[type="email"], input[type="password"]{
+    text-align: left !important;
+}
+.teacher-thumb{
+    height: fit-content !important;
+}.teacher-thumb img{
+    min-height: 55px;
+}
+.list-inline{
+    text-align: left;
+}
+::marker{
+    color: red;
+}
+.course-features li{
+    flex-direction: row-reverse;
+}
+.course-info-list ul li a{
+    display: flex;
+    justify-content: space-between;
+}
+.curriculum-list ul li{
+    flex-direction: row-reverse;
+    cursor: pointer;
+}
+.lessonBroken{
+    background: #6d6d6d;
+    color: white;
+}
+.page-item.active .page-link{
+    background-color: #4c1864 !important;
+    border-color: #4c1864 !important;
+}
+.widget_archive ul li.active a{
+    color: blue !important;
+}
+.action-box img, .ttr-post-media img{
+    height: 200px !important;
+}
+.sourceDownloadBtn:hover{
+    background-color: green !important;
+    color: white !important;
+}.playBtn:hover{
+    background-color: red !important;
+    color: white !important;
+}
