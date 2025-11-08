@@ -1,66 +1,113 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# WebLearning
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A learning-focused Laravel web application created to explore and practice core Laravel concepts. This repository contains my first Laravel project (built last year) and demonstrates foundational features such as routing, controllers, models, views, database migrations and seeding, and basic authentication patterns. It is provided as-is and can be a useful portfolio piece or a starting point for further learning and improvement.
 
-## About Laravel
+Important maintainer note
+- I wrote this project last year using Laravel. Since then I moved my focus to .NET and I no longer actively maintain this repository.
+- I do not remember all implementation details and the codebase may contain bugs, insecure patterns, or outdated dependencies.
+- Treat this repository as an educational/resume project rather than production-ready software.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+Table of contents
+- Project status
+- Key concepts demonstrated
+- Requirements
+- Quick start (local)
+- Common tasks
+- Known issues & security notes
+- Contributing
+- License & contact
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Project status
+- Status: Archive / Not actively maintained
+- Purpose: learning and portfolio
+- Tested: Basic manual testing only (no guarantee of full test coverage)
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+Key concepts demonstrated
+- Laravel MVC structure: routes, controllers, views, models
+- Database migrations and seeders
+- Eloquent relationships and CRUD operations
+- Basic authentication and authorization patterns (where implemented)
+- Front-end integration (basic asset tooling)
+- Environment configuration via .env
 
-## Learning Laravel
+Requirements
+- PHP (version compatible with the Laravel release used in this repo)
+- Composer
+- A supported database (MySQL, MariaDB, or SQLite for quick testing)
+- Node.js & npm (if front-end assets are included)
+- Optional: Docker for containerized development
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+Quick start (local)
+1. Clone the repository
+   git clone https://github.com/cheloei/WebLearning.git
+   cd WebLearning
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+2. Install PHP dependencies
+   composer install
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+3. Install JavaScript dependencies (if the project uses front-end tooling)
+   npm install
+   # then for development:
+   npm run dev
+   # or to build for production:
+   npm run build
 
-## Laravel Sponsors
+4. Environment configuration
+   cp .env.example .env
+   - Edit .env to configure your database and other environment variables.
+   - Generate the application key:
+     php artisan key:generate
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+5. Database setup
+   php artisan migrate
+   # optionally seed sample data
+   php artisan db:seed
 
-### Premium Partners
+6. Run the application
+   php artisan serve
+   - Visit http://127.0.0.1:8000 in your browser
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+Common tasks
+- Run tests (if tests exist)
+  php artisan test
 
-## Contributing
+- Create a new migration
+  php artisan make:migration create_example_table
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+- Create controller/model
+  php artisan make:controller ExampleController
+  php artisan make:model Example -m
 
-## Code of Conduct
+Known issues & security notes
+- This was my first Laravel project and it may contain:
+  - Outdated package versions
+  - Security issues or unsafe patterns (input handling, authentication scopes, CSRF, etc.)
+  - Missing tests or incomplete edge-case handling
+- Before using this code in production:
+  - Audit dependencies and upgrade Laravel and packages to supported versions
+  - Run security scans and static analysis tools (e.g., larastan, PHPStan)
+  - Add or expand automated tests
+  - Review configuration for secrets and environment variables
+- If you find bugs or security concerns, please open an issue.
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Contributing
+- I am not actively maintaining this repository. However, contributions are welcome.
+- If you want to improve the project (fix bugs, modernize to a recent Laravel version, add tests), please:
+  - Fork the repo
+  - Create a branch for your work
+  - Open a pull request with a clear description of changes and rationale
+  - Include tests where applicable
 
-## Security Vulnerabilities
+Why keep this in a resume?
+- The project documents a learning journey: it shows practical experience applying Laravel concepts.
+- Even if not perfect, it demonstrates initiative, familiarity with web app structure, and real code you can discuss during interviews.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Contact
+- Repository: https://github.com/cheloei/WebLearning
+- For questions or to collaborate, open an issue or pull request on GitHub.
 
-## License
+License
+- Default to MIT unless otherwise specified in the repository. Check the LICENSE file for the exact terms.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Acknowledgements
+- Built using Laravel and its ecosystem. This project exists primarily as a learning artifact and portfolio piece.
